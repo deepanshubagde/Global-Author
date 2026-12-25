@@ -1,0 +1,6 @@
+{
+  "name": "The Global Author Studio",
+  "description": "Your Idea. Your Book. Our Complete Execution. A premium done-for-you book creation, writing, and global publishing consultancy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

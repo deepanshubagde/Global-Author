@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  --color-chocolate: #21130f;
+  --color-espresso: #302019;
+  --color-espresso-soft: #291a14;
+  --color-charcoal: #171412;
+  --color-gold: #c99a45;
+  --color-champagne: #e7c78a;
+  --color-ivory: #f7f0e5;
+  --color-muted: #c8b9a5;
+
+  --font-serif: "Cormorant Garamond", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Manrope", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: #21130f;
+    color: #f7f0e5;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: #21130f;
+    color: #f7f0e5;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #e7c78a;
+    outline-offset: 3px;
+  }
+}
+
+.gold-rule {
+  background: linear-gradient(
+    90deg,
+    rgba(201, 154, 69, 0) 0%,
+    rgba(201, 154, 69, 0.55) 50%,
+    rgba(201, 154, 69, 0) 100%
+  );
+}
+
+.gold-rule-left {
+  background: linear-gradient(
+    90deg,
+    rgba(201, 154, 69, 0.65) 0%,
+    rgba(201, 154, 69, 0.15) 70%,
+    rgba(201, 154, 69, 0) 100%
+  );
+}
+
+.gold-cta-surface {
+  background: linear-gradient(135deg, #d7ac5c 0%, #c99a45 55%, #b58635 100%);
+}
+
+.gold-cta-surface:hover {
+  background: linear-gradient(135deg, #e7c78a 0%, #d4a652 55%, #c1913e 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
